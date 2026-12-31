@@ -6,7 +6,7 @@ You don't need to download anything here. The Hexcal app looks for new firmware 
 
 ## What a release holds
 
-- one image for each part that has firmware: `bridge` and `lamp_app` (Hexcal Studio), `rgb` (Hexcal RGB)
+- one image for each part that has firmware: `bridge` and `lamp_app` (Hexcal Studio), `studio_esp32` (Hexcal Studio Smart), `rgb` (Hexcal RGB)
 - `firmware-list.json`: each image's version, size, SHA-256 and the oldest Hexcal app that can install it
 - `firmware-list.json.sig`: Hexcal's signature over that list
 
